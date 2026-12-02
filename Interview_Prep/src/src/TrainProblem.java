@@ -29,6 +29,11 @@ public class TrainProblem
         return maxSoFar;
     }
 
+    public static void rameshCafe()
+    {
+
+    }
+
     public static void main(String[] args)
     {
         int arr[] = {1030,1050,1035,1050,1037};
