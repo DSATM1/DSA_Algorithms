@@ -34,6 +34,9 @@ public class MainCircularQueueSM
 
         System.out.println();
 
+        System.out.println("Peek : " + q.peek());
+        System.out.println();
+
         q.display();
     }
 }
