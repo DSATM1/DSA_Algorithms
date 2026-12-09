@@ -119,8 +119,8 @@ public class CHatArrays
                 countZero++;
             }
         }
-        System.out.print("Count of Positive Elements : " + countNegative +
-                "\nCount of Negative Elements : " + countPositive +
+        System.out.print("Count of Positive Elements : " + countPositive +
+                "\nCount of Negative Elements : " + countNegative +
                 "\nCount of Zero Elements : " + countZero);
         System.out.println();
     }
@@ -151,10 +151,12 @@ public class CHatArrays
     public static void secondLargest()
     {
         int arr[] = {12, 35, 1, 10, 34, 1};
+//        int arr[] = {10,10,10,10};
+//        int[] arr = {35, 10, 20, 5};
         int largest = arr[0];
         int secondlargest = arr[0];
 
-        for(int i = 1; i < arr.length; i++)
+        for(int i = 0; i < arr.length; i++)
         {
             if(arr[i] > largest) {
                 secondlargest = largest;
@@ -165,20 +167,20 @@ public class CHatArrays
                 secondlargest = arr[i];
             }
         }
-        System.out.println(secondlargest);
+        System.out.println("Second Largest Element : " + secondlargest);
     }
 
     static void main(String[] args)
     {
-//        printArray();
-//        sumOfArray();
-//        averageOfArray();
-//        largestElementInArray();
-//        smallestElementInArray();
-//        countEvenOdd();
-//        elementStatus();
-//        LinearSearch();
-          secondLargest();
+        printArray();
+        sumOfArray();
+        averageOfArray();
+        largestElementInArray();
+        smallestElementInArray();
+        countEvenOdd();
+        elementStatus();
+        LinearSearch();
+        secondLargest();
     }
 }
 
