@@ -150,24 +150,39 @@ public class CHatArrays
     // Find second-largest element
     public static void secondLargest()
     {
-        int arr[] = {12, 35, 1, 10, 34, 1};
-//        int arr[] = {10,10,10,10};
-//        int[] arr = {35, 10, 20, 5};
-        int largest = arr[0];
-        int secondlargest = arr[0];
-
+        int arr[] = {36, 35, 1, 10, 34, 1};
+       //int arr[] = {10,10,10,10};
+       // int[] arr = {35, 10, 20, 5};
+        int largest = Integer.MAX_VALUE;
+       int secondlargest = Integer.MIN_VALUE;
+        boolean foundSecond = false;
         for(int i = 0; i < arr.length; i++)
         {
-            if(arr[i] > largest) {
+            if( arr[i] > largest) {
                 secondlargest = largest;
                 largest = arr[i];
             }
             else if(arr[i] > secondlargest)
             {
                 secondlargest = arr[i];
+                foundSecond = true;
+            }
+            else if(arr[i] < largest)
+            {
+                if(!foundSecond || arr[i] > secondlargest)
+                {
+                    foundSecond = true;
+                }
             }
         }
-        System.out.println("Second Largest Element : " + secondlargest);
+        if(foundSecond)
+        {
+            System.out.println("Second Largest Element : " + secondlargest);
+        }
+        else
+        {
+            System.out.println("Second Largest Element not found");
+        }
     }
 
     static void main(String[] args)
