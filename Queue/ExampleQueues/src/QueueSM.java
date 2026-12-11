@@ -88,5 +88,4 @@ public class QueueSM
         }
         System.out.print("<- Rear");
     }
-
 }
