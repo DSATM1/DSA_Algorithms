@@ -5,18 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2ab80ae2-828e-4087-9447-2a4c9022b66e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/../Collection_Framework/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Collection_Framework/.idea/Collection_Framework.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Collection_Framework/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Collection_Framework/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Collection_Framework/Collection_Example/Collection_Example.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../LeetCode/.idea/LeetCode.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../LeetCode/Leet_Programs/Leet_Programs.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../LeetCode/Leet_Programs/src/StockBuySell.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Trees/.idea/Trees.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Trees/Example_Programs/Example_Programs.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Collection_Framework/Collection_Example/src/DequeueDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Collection_Framework/Collection_Example/src/DeriverQueueUsingStack.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Collection_Framework/Collection_Example/src/QueueUsingStack.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ExampleQueues/src/QueueSM.java" beforeDir="false" afterPath="$PROJECT_DIR$/ExampleQueues/src/QueueSM.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
